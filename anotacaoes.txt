@@ -1,0 +1,9 @@
+node -v -> olha a versção
+
+npm init -> inicializa o projeto vai criar um package.json
+
+git init -> pra iniciar o repositorio
+
+npm install nodemon --save-dev-> executa altomaticamente o arquivo 
+--save-dev quando quiser instalar uma bliblioteca apenas para desenvolvimento não vai para deploi
+-g instala no node global da maquina podendo ser usado em todos porjetos
