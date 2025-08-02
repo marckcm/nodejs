@@ -7,3 +7,15 @@ git init -> pra iniciar o repositorio
 npm install nodemon --save-dev-> executa altomaticamente o arquivo 
 --save-dev quando quiser instalar uma bliblioteca apenas para desenvolvimento não vai para deploi
 -g instala no node global da maquina podendo ser usado em todos porjetos
+
+https://github.com/felipemotarocha/curso-nodejs-dicasparadevs/tree/main
+
+https://mongoosejs.com/
+
+https://cloud.mongodb.com/
+
+Postman para fazer o crud
+
+Aula de Github:
+
+https://www.youtube.com/watch?v=Yp0RRTdtkqY&t=2s&ab_channel=FelipeRocha%E2%80%A2FullStackClub
